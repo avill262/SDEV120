@@ -1,0 +1,123 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.0.3 Chrome/140.0.7339.249 Electron/38.7.0 Safari/537.36" version="29.0.3">
+  <diagram name="Page-1" id="zPAh7RG3mcI6yRjy7Dkv">
+    <mxGraphModel dx="1028" dy="1807" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="qUfARKZTOqFEGdDwUP3P-10" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="VbZ0HkRWRhIkuGwGSrH3-1" target="qUfARKZTOqFEGdDwUP3P-1" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="VbZ0HkRWRhIkuGwGSrH3-1" value="Start" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="365" y="-1080" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="qUfARKZTOqFEGdDwUP3P-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="qUfARKZTOqFEGdDwUP3P-1" target="qUfARKZTOqFEGdDwUP3P-4" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="qUfARKZTOqFEGdDwUP3P-1" value="Declarations&lt;div&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;num qtyOrdered&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;num itemPrice=2.99&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;num discountRate&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;num totalCost&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;num Discounts[5]=0, 0.05, 0.1, 0.15, 0.20&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;num qtyLimits[5]=0, 11, 26, 51, 101&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;num Quit=-1&lt;br&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;" parent="1" vertex="1">
+          <mxGeometry x="285" y="-960" width="280" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="qUfARKZTOqFEGdDwUP3P-12" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="qUfARKZTOqFEGdDwUP3P-4" target="qUfARKZTOqFEGdDwUP3P-5" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="qUfARKZTOqFEGdDwUP3P-4" value="&#xa;&#xa;&#xa;&#xa;Housekeeping()" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=10;fillColor=#ffffff;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;swimlaneFillColor=#ffffff;" parent="1" vertex="1">
+          <mxGeometry x="315" y="-770" width="220" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="qUfARKZTOqFEGdDwUP3P-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" parent="qUfARKZTOqFEGdDwUP3P-4" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="115" y="96" as="targetPoint" />
+            <mxPoint x="400" y="150" as="sourcePoint" />
+            <Array as="points">
+              <mxPoint x="400" y="96" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qUfARKZTOqFEGdDwUP3P-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="qUfARKZTOqFEGdDwUP3P-5" target="qUfARKZTOqFEGdDwUP3P-7" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="qUfARKZTOqFEGdDwUP3P-17" value="Yes" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="qUfARKZTOqFEGdDwUP3P-14" vertex="1" connectable="0">
+          <mxGeometry x="-0.0629" y="1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qUfARKZTOqFEGdDwUP3P-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="qUfARKZTOqFEGdDwUP3P-5" target="qUfARKZTOqFEGdDwUP3P-8" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="qUfARKZTOqFEGdDwUP3P-18" value="No" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="qUfARKZTOqFEGdDwUP3P-15" vertex="1" connectable="0">
+          <mxGeometry x="-0.2391" y="1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qUfARKZTOqFEGdDwUP3P-5" value="qtyOrdered &amp;lt;&amp;gt; Quit" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.decision;whiteSpace=wrap;" parent="1" vertex="1">
+          <mxGeometry x="345" y="-650" width="160" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="qUfARKZTOqFEGdDwUP3P-7" value="&#xa;&#xa;&#xa;&#xa;discountDecision()" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=10;fillColor=#ffffff;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;swimlaneFillColor=#ffffff;" parent="1" vertex="1">
+          <mxGeometry x="610" y="-620" width="220" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="qUfARKZTOqFEGdDwUP3P-13" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="qUfARKZTOqFEGdDwUP3P-8" target="qUfARKZTOqFEGdDwUP3P-9" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="qUfARKZTOqFEGdDwUP3P-8" value="&#xa;&#xa;&#xa;&#xa;End()" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=10;fillColor=#ffffff;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;swimlaneFillColor=#ffffff;" parent="1" vertex="1">
+          <mxGeometry x="315" y="-480" width="220" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="qUfARKZTOqFEGdDwUP3P-9" value="Stop" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="365" y="-350" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="dUG4v2RTRiSa-1LHp7Vu-4" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="dUG4v2RTRiSa-1LHp7Vu-1" target="dUG4v2RTRiSa-1LHp7Vu-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dUG4v2RTRiSa-1LHp7Vu-1" value="housekeeping()" style="html=1;dashed=0;whiteSpace=wrap;shape=mxgraph.dfd.start" vertex="1" parent="1">
+          <mxGeometry x="305" y="-200" width="240" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="dUG4v2RTRiSa-1LHp7Vu-5" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="dUG4v2RTRiSa-1LHp7Vu-2" target="dUG4v2RTRiSa-1LHp7Vu-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dUG4v2RTRiSa-1LHp7Vu-2" value="Output &quot;Please enter the quantity of items ordered or -1 to quit&quot;&lt;div&gt;Input qtyOrdered&lt;/div&gt;" style="html=1;dashed=0;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="265" y="-120" width="320" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="dUG4v2RTRiSa-1LHp7Vu-3" value="return" style="html=1;dashed=0;whiteSpace=wrap;shape=mxgraph.dfd.start" vertex="1" parent="1">
+          <mxGeometry x="325" y="-20" width="200" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="dUG4v2RTRiSa-1LHp7Vu-12" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="dUG4v2RTRiSa-1LHp7Vu-6">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="425" y="200" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dUG4v2RTRiSa-1LHp7Vu-6" value="discountDecision()" style="html=1;dashed=0;whiteSpace=wrap;shape=mxgraph.dfd.start" vertex="1" parent="1">
+          <mxGeometry x="285" y="120" width="280" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="dUG4v2RTRiSa-1LHp7Vu-13" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" target="dUG4v2RTRiSa-1LHp7Vu-9">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="425" y="250" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dUG4v2RTRiSa-1LHp7Vu-14" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="dUG4v2RTRiSa-1LHp7Vu-9" target="dUG4v2RTRiSa-1LHp7Vu-11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dUG4v2RTRiSa-1LHp7Vu-9" value="output &quot;Your discount rate is: &quot;, discounts[]&lt;div&gt;output &quot;Your final total will be: &quot;, (itemPrice*qtyOrdered)*discounts[x]&lt;/div&gt;&lt;div&gt;output &quot;Please enter another quantity or -1 to quit: &quot;&lt;/div&gt;" style="html=1;dashed=0;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="250" y="360" width="350" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="dUG4v2RTRiSa-1LHp7Vu-11" value="return" style="html=1;dashed=0;whiteSpace=wrap;shape=mxgraph.dfd.start" vertex="1" parent="1">
+          <mxGeometry x="335" y="480" width="180" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="dUG4v2RTRiSa-1LHp7Vu-18" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="dUG4v2RTRiSa-1LHp7Vu-15" target="dUG4v2RTRiSa-1LHp7Vu-16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dUG4v2RTRiSa-1LHp7Vu-15" value="end()" style="html=1;dashed=0;whiteSpace=wrap;shape=mxgraph.dfd.start" vertex="1" parent="1">
+          <mxGeometry x="330" y="570" width="190" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="dUG4v2RTRiSa-1LHp7Vu-19" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="dUG4v2RTRiSa-1LHp7Vu-16" target="dUG4v2RTRiSa-1LHp7Vu-17">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dUG4v2RTRiSa-1LHp7Vu-16" value="output &quot;Thank you and have a nice day!&quot;" style="html=1;dashed=0;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="320" y="670" width="210" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="dUG4v2RTRiSa-1LHp7Vu-17" value="return" style="html=1;dashed=0;whiteSpace=wrap;shape=mxgraph.dfd.start" vertex="1" parent="1">
+          <mxGeometry x="335" y="780" width="180" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="dUG4v2RTRiSa-1LHp7Vu-24" value="x=qtyOrdered-1&lt;div&gt;while qtyOrdered &amp;lt; qty_Limits[x]&lt;/div&gt;&lt;div&gt;x=x-1&lt;/div&gt;" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="320" y="200" width="210" height="120" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
